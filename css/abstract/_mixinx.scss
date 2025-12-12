@@ -1,0 +1,10 @@
+@mixin flex($align-items: flex-start, $justify-content: flex-start) {
+  display: flex;
+  align-items: $align-items;
+  justify-content: $justify-content;
+}
+
+@mixin resetLink() {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,40 @@
+.btn {
+  @include resetLink();
+  font-size: 1.6rem;
+  padding: 1rem 2.5rem;
+  transition: all 0.3s;
+  cursor: pointer;
+
+  &--primary {
+    border: none;
+    background-image: linear-gradient(
+      to right bottom,
+      $color-primary-light,
+      $color-primary-dark
+    );
+    border-radius: 10rem;
+    color: $color-grey-light-2;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 1rem 2rem rgba($color-black, 0.2);
+    }
+
+    &:active {
+      transform: translateY(-1px);
+      box-shadow: 0 0.5rem 1rem rgba($color-black, 0.2);
+    }
+  }
+
+  &--secondary {
+    &:link,
+    &:visited {
+      border: 2px solid $color-primary;
+    }
+
+    &:hover {
+      color: #fff;
+      background-color: $color-primary;
+    }
+  }
+}
